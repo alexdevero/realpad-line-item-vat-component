@@ -1,0 +1,45 @@
+{
+  "name": "realpad-exercise",
+  "version": "1.0.0",
+  "description": "Exercise for creating line item VAT component in React",
+  "repository": {
+    "type": "git",
+    "url": "github.com:alexdevero/realpad-line-item-vat-component.git"
+  },
+  "engines": {
+    "node": "^22.12.0",
+    "pnpm": "^10.26.2"
+  },
+  "license": "MIT",
+  "author": "@alexdevero",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "lint": "oxlint src",
+    "format": "oxfmt src",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.5",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.1",
+    "globals": "16.5.0",
+    "oxc": "1.0.1",
+    "oxfmt": "0.21.0",
+    "oxlint": "1.36.0",
+    "prettier": "3.7.4",
+    "typescript": "5.9.3",
+    "vite": "7.2.4",
+    "vitest": "4.0.16"
+  },
+  "packageManager": "pnpm@10.26.2+sha512.0e308ff2005fc7410366f154f625f6631ab2b16b1d2e70238444dd6ae9d630a8482d92a451144debc492416896ed16f7b114a86ec68b8404b2443869e68ffda6"
+}
