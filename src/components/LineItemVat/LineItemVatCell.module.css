@@ -1,0 +1,29 @@
+/* Intentionally empty – layout is controlled by parent */
+.cell {
+}
+
+.input,
+.select {
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid oklch(55.1% 0.027 264.364);
+}
+
+.input:hover:not(:disabled),
+.select:hover:not(:disabled) {
+  border-color: oklch(60% 0.05 264);
+}
+
+.input:focus,
+.select:focus {
+  outline: none;
+  border-color: oklch(62% 0.12 264);
+  box-shadow: 0 0 0 2px oklch(62% 0.12 264 / 0.25);
+}
+
+.input:disabled,
+.select:disabled {
+  background-color: oklch(34% 0.01 264);
+  color: oklch(55% 0.02 264);
+  cursor: not-allowed;
+}
