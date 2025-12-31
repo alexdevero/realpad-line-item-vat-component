@@ -1,7 +1,7 @@
 import { useState, type FC } from 'react'
 import clsx from 'clsx'
 
-import type { FieldType, LineItemVatClassNames, LineItemVatState } from './types'
+import type { FieldType, LineItemVatClassNames, LineItemVatDTO, LineItemVatState } from './types'
 import { LineItemVatCell, type LineItemVatCellProps } from './LineItemVatCell'
 import { parseMoney, recalculateStateValues } from './LineItemVat.utils'
 
@@ -16,10 +16,8 @@ type Props = {
   className?: string
   classNames?: LineItemVatClassNames
   disabled?: boolean
-  initialValues?: {
-    [K in keyof LineItemVatState]: number
-  }
-  onChange: ({ net, gross, vatRate }: { net: number; gross: number; vatRate: number }) => void
+  initialValues?: LineItemVatDTO
+  onChange: ({ net, gross, vatRate }: LineItemVatDTO) => void
 } & Pick<LineItemVatCellProps<FieldType>, 'vatRateOptions'>
 
 /**

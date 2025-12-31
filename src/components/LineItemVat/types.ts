@@ -8,14 +8,19 @@ export type LineItemVatClassNames = {
   root?: string
 } & LineItemVatCellClassNames
 
-export type LineItemVatState = {
-  net: string
-  gross: string
+export type FieldElement = 'input' | 'select'
+
+export type VatRateOption = { label: string; value: number }
+
+export type LineItemVatDTO = {
+  net: number
+  gross: number
   vatRate: number
 }
 
-export type FieldElement = 'input' | 'select'
+export type LineItemVatState = Omit<LineItemVatDTO, 'net' | 'gross'> & {
+  net: string
+  gross: string
+}
 
 export type FieldType = keyof LineItemVatState
-
-export type VatRateOption = { label: string; value: number }
