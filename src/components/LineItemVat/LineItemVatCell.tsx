@@ -82,6 +82,7 @@ export const LineItemVatCell = <T extends FieldType>({
         <input
           className={clsx(classes.input, classNames?.input)}
           disabled={disabled}
+          inputMode="decimal"
           value={value}
           onBlur={onBlur}
           onChange={({ target }) => handleChange(target.value)}
