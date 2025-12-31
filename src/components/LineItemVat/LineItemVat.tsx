@@ -1,12 +1,12 @@
 import { useState, type FC } from 'react'
 import clsx from 'clsx'
 
-import type { FieldType, LineItemVatClassNames, LineItemVatDTO, LineItemVatState } from './types'
 import { LineItemVatCell, type LineItemVatCellProps } from './LineItemVatCell'
 import { parseMoney, recalculateStateValues } from './LineItemVat.utils'
+import { formatMoney } from './vat.utils'
+import type { FieldType, LineItemVatClassNames, LineItemVatDTO, LineItemVatState } from './types'
 
 import classes from './LineItemVat.module.css'
-import { formatMoney } from './vat.utils'
 
 // Used to render Net → VAT → Gross in logical calculation order
 const lineItemsFields = ['net', 'vatRate', 'gross'] as const satisfies FieldType[]
