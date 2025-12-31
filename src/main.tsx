@@ -1,7 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 
-import Demo from './Demo.tsx'
+import LineItemVatDemo from './LineItemVatDemo.tsx'
 
 import './index.css'
 
@@ -13,6 +13,6 @@ if (!root) {
 
 createRoot(root).render(
   <StrictMode>
-    <Demo />
+    <LineItemVatDemo />
   </StrictMode>,
 )

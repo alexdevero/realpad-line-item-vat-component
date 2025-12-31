@@ -181,3 +181,16 @@ The `LineItemVat` component itself does not perform side effects and only emits 
 - Add support for multiple currencies and localized formatting.
 - Improve keyboard navigation for faster data entry.
 - Add optimistic UI updates with rollback on backend validation errors.
+
+## Running the demo
+
+The project includes a small demo component that renders `LineItemVat` with example data to make local testing and review easier.
+
+To run it locally:
+
+```bash
+pnpm i
+pnpm dev
+```
+
+Node.js 22+ is recommended.
